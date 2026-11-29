@@ -348,6 +348,26 @@ const LESSON = {
       ]
     },
 
+    {
+      type: "drill", label: "extra drill · automaticity", sticker: "stopwatch",
+      title: "Extra drill: twelve more, twice each",
+      instructions: "Write the answer and press <b>Enter</b>. Each one must be right <b>twice</b>.",
+      items: [
+        { cue: "was or were?", prompt: "I ___ at home", answers: ["was"] },
+        { cue: "was or were?", prompt: "we ___ tired", answers: ["were"] },
+        { cue: "V2", prompt: "buy →", answers: ["bought"] },
+        { cue: "V2", prompt: "see →", answers: ["saw"] },
+        { cue: "V2", prompt: "eat →", answers: ["ate"] },
+        { cue: "V2", prompt: "come →", answers: ["came"] },
+        { cue: "−", prompt: "I / not / see / him", answers: ["i did not see him"] },
+        { cue: "?", prompt: "you / go / out", answers: ["did you go out"] },
+        { cue: "?", prompt: "where / you / be", answers: ["where were you"] },
+        { cue: "−", prompt: "it / not / be / cold", answers: ["it was not cold"] },
+        { cue: "-ed", prompt: "stop →", answers: ["stopped"] },
+        { cue: "-ed", prompt: "study →", answers: ["studied"] }
+      ]
+    },
+
     /* ================= 7 · WRITING ================= */
     { type: "part", n: "07", icon: "pencil", title: "Writing", text: "Your own statement." },
 

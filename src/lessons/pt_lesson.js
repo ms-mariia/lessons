@@ -268,6 +268,26 @@ const LESSON = {
       ]
     },
 
+    {
+      type: "drill", label: "extra drill · automaticity", sticker: "stopwatch",
+      title: "Extra drill: twelve more, twice each",
+      instructions: "Write the answer and press <b>Enter</b>. Each one must be right <b>twice</b>.",
+      items: [
+        { cue: "had + V3", prompt: "I / already / see / the movie", answers: ["I had already seen the movie"] },
+        { cue: "had + V3 −", prompt: "she / not / read / the book", answers: ["she had not read the book"] },
+        { cue: "had + V3 ?", prompt: "you / finish / before 6", answers: ["had you finished before 6"] },
+        { cue: "V3", prompt: "write →", answers: ["written"] },
+        { cue: "V3", prompt: "forget →", answers: ["forgotten"] },
+        { cue: "V3", prompt: "begin →", answers: ["begun"] },
+        { cue: "V3", prompt: "steal →", answers: ["stolen"] },
+        { cue: "past perfect", prompt: "when we arrived, the movie / already / start", answers: ["the movie had already started", "when we arrived the movie had already started"] },
+        { cue: "word", prompt: "a book about your own life", answers: ["an autobiography", "autobiography"] },
+        { cue: "word", prompt: "the person who wrote the book", answers: ["the author", "author", "the writer", "writer"] },
+        { cue: "word", prompt: "the main person in a story", answers: ["the main character", "main character", "the hero", "hero"] },
+        { cue: "word", prompt: "a movie ___ on a true story", answers: ["based"] }
+      ]
+    },
+
     /* ================= 7 · WRITING ================= */
     { type: "part", n: "07", icon: "pencil", title: "Writing", text: "Your own plot twist." },
 

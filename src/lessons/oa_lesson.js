@@ -144,10 +144,10 @@ const LESSON = {
       instructions: "Read the story and choose the correct option for each gap (A–D).",
       items: [
         { q: "Last Saturday I didn’t have to go to ___, so I slept until ten.", options: ["the school", "school", "a school", "schools"], answer: 1 },
-        { q: "My cousin Ira came to Kyiv from ___ for the weekend.", options: ["the Poland", "a Poland", "Poland", "Polands"], answer: 2 },
+        { q: "My cousin Ashley came to Kyiv from ___ for the weekend.", options: ["the Poland", "a Poland", "Poland", "Polands"], answer: 2 },
         { q: "First we walked along ___ and had coffee.", options: ["Khreshchatyk", "the Khreshchatyk", "a Khreshchatyk", "Khreshchatyks"], answer: 0 },
         { q: "Then we took a boat trip on ___.", options: ["Dnipro", "a Dnipro", "Dnipros", "the Dnipro"], answer: 3 },
-        { q: "Ira loves ___, so we went to a museum after that.", options: ["the history", "a history", "history", "histories"], answer: 2 },
+        { q: "Ashley loves ___, so we went to a museum after that.", options: ["the history", "a history", "history", "histories"], answer: 2 },
         { q: "___ museum was small, but very interesting.", options: ["A", "The", "—", "An"], answer: 1 },
         { q: "In the evening we went to ___ to see a comedy.", options: ["the movies", "movies", "a movies", "movie"], answer: 0 },
         { q: "___ was really funny — we laughed a lot!", options: ["Movie", "A movie", "Movies", "The movie"], answer: 3 },

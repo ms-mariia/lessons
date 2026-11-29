@@ -579,7 +579,7 @@ const LESSON = {
       items: [
         { text: "Great news! Our school team [[has won|'s won]]" + H("win") + " the city cup!", why: "news, result now → has won." },
         { text: "They [[beat]]" + H("beat") + " Lyceum 17 in the final yesterday.", why: "yesterday → past." },
-        { text: "Dasha [[scored]]" + H("score") + " two goals in the second half.", why: "detail → past." },
+        { text: "Chloe [[scored]]" + H("score") + " two goals in the second half.", why: "detail → past." },
         { text: "Oh no — Max [[has broken|'s broken]]" + H("break") + " his arm!", why: "news → has broken." },
         { text: "“How [[did]] he [[do]]" + H("do") + " that?”", why: "a question about details → did." },
         { text: "“He [[fell]]" + H("fall") + " during training on Tuesday.”", why: "detail → fell." },
@@ -644,14 +644,14 @@ const LESSON = {
       instructions: "Read the report. True or false? If it’s false, choose the correct sentence.",
       text: `<div class="article"><span class="tag">school sports</span>
           <h4>Kyiv Wolves are champions!</h4>
-          <p>The Kyiv Wolves girls’ volleyball team have won the city league for the first time. On Saturday they beat last year’s champions 3–1 in an incredible final. The captain, Sofia, played superbly: she won 14 points and led the team when they were losing in the second set.</p>
-          <p>It hasn’t been an easy season. In October two players gave up volleyball, and the team lost their first three games. “We’ve worked so hard since then,” Sofia says. “We’ve trained four times a week since November.”</p>
+          <p>The Kyiv Wolves girls’ volleyball team have won the city league for the first time. On Saturday they beat last year’s champions 3–1 in an incredible final. The captain, Emma, played superbly: she won 14 points and led the team when they were losing in the second set.</p>
+          <p>It hasn’t been an easy season. In October two players gave up volleyball, and the team lost their first three games. “We’ve worked so hard since then,” Emma says. “We’ve trained four times a week since November.”</p>
           <p>The Wolves have now won eleven games in a row. Next month they are taking part in the national tournament in Lviv. “We’ve never played there,” says coach Ms. Hrytsenko, “but I think we’ll surprise a lot of people.”</p></div>`,
       items: [
         { q: "The Wolves have won the city league before.", answer: false, fix: ["It’s the first time they have won it.", "They won it last year.", "They have won it three times."], fixAnswer: 0 },
         { q: "They beat last year’s champions in the final.", answer: true, fix: [], fixAnswer: 0 },
         { q: "The final result was 3–1.", answer: true, fix: [], fixAnswer: 0 },
-        { q: "Sofia is the team’s coach.", answer: false, fix: ["She is the captain.", "She gave up volleyball.", "She is a fan."], fixAnswer: 0 },
+        { q: "Emma is the team’s coach.", answer: false, fix: ["She is the captain.", "She gave up volleyball.", "She is a fan."], fixAnswer: 0 },
         { q: "The team was losing in the second set.", answer: true, fix: [], fixAnswer: 0 },
         { q: "The season started very well.", answer: false, fix: ["They lost their first three games.", "They won their first three games.", "They didn’t play in October."], fixAnswer: 0 },
         { q: "Two players gave up volleyball in October.", answer: true, fix: [], fixAnswer: 0 },
@@ -704,6 +704,26 @@ const LESSON = {
       ]
     },
 
+    {
+      type: "drill", label: "extra drill · automaticity", sticker: "stopwatch",
+      title: "Extra drill: twelve more, twice each",
+      instructions: "Write the answer and press <b>Enter</b>. Each one must be right <b>twice</b>.",
+      items: [
+        { cue: "present perfect", prompt: "I / never / win / a medal", answers: ["I have never won a medal"] },
+        { cue: "past simple", prompt: "we / lose / the final / last year", answers: ["we lost the final last year"] },
+        { cue: "present perfect ?", prompt: "you / ever / play / volleyball", answers: ["have you ever played volleyball"] },
+        { cue: "past simple ?", prompt: "when / you / start / tennis", answers: ["when did you start tennis", "when did you start playing tennis"] },
+        { cue: "present perfect −", prompt: "she / not / score / this season", answers: ["she has not scored this season"] },
+        { cue: "V3", prompt: "win →", answers: ["won"] },
+        { cue: "V3", prompt: "beat →", answers: ["beaten"] },
+        { cue: "V3", prompt: "lose →", answers: ["lost"] },
+        { cue: "for or since?", prompt: "___ 2019", answers: ["since", "since 2019"] },
+        { cue: "for or since?", prompt: "___ three years", answers: ["for", "for three years"] },
+        { cue: "past simple", prompt: "they / beat / Spain / on Sunday", answers: ["they beat spain on sunday"] },
+        { cue: "present perfect", prompt: "our team / just / score", answers: ["our team has just scored"] }
+      ]
+    },
+
     /* ================= 7 · WRITING ================= */
     { type: "part", n: "07", icon: "pencil", title: "Writing", text: "Your sports news report." },
 
@@ -718,7 +738,7 @@ const LESSON = {
         { label: "6+ sport words (they light up)", words: 6 },
         { label: "at least 8 sentences", sentences: 8 }
       ],
-      sample: "Kyiv Lions have won the city cup! They beat the Dnipro Eagles 3–1 in the final on Sunday. The score at half-time was 1–1. Then the captain, Andriy, scored two superb goals. It was an incredible victory, because the Lions lost their first two games this season. They have trained every day since September. They have now won nine games in a row. Next month they are taking part in the national tournament."
+      sample: "Kyiv Lions have won the city cup! They beat the Dnipro Eagles 3–1 in the final on Sunday. The score at half-time was 1–1. Then the captain, Ryan, scored two superb goals. It was an incredible victory, because the Lions lost their first two games this season. They have trained every day since September. They have now won nine games in a row. Next month they are taking part in the national tournament."
     },
 
     /* ================= 8 · SELF-CHECK ================= */

@@ -237,6 +237,26 @@ const LESSON = {
       ]
     },
 
+    {
+      type: "drill", label: "extra drill · automaticity", sticker: "stopwatch",
+      title: "Extra drill: twelve more, twice each",
+      instructions: "Write the answer and press <b>Enter</b>. Each one must be right <b>twice</b>.",
+      items: [
+        { cue: "go + -ing", prompt: "go ___ (in the pool)", answers: ["swimming", "go swimming"] },
+        { cue: "go + -ing", prompt: "go ___ (at the mall)", answers: ["shopping", "go shopping"] },
+        { cue: "do", prompt: "___ my homework", answers: ["do", "do my homework"] },
+        { cue: "past", prompt: "go →", answers: ["went"] },
+        { cue: "V3", prompt: "go →", answers: ["gone"] },
+        { cue: "past", prompt: "do →", answers: ["did"] },
+        { cue: "V3", prompt: "do →", answers: ["done"] },
+        { cue: "no to!", prompt: "go ___ (to your house)", answers: ["home", "go home"] },
+        { cue: "go on", prompt: "go on ___ (summer, no school)", answers: ["vacation", "go on vacation"] },
+        { cue: "do the…", prompt: "do the ___ (wash plates)", answers: ["dishes", "do the dishes"] },
+        { cue: "do", prompt: "do ___ (sport, the gym)", answers: ["exercise", "do exercise"] },
+        { cue: "past −", prompt: "I / not / go / out", answers: ["i did not go out"] }
+      ]
+    },
+
     /* ================= 7 · WRITING ================= */
     { type: "part", n: "07", icon: "pencil", title: "Writing", text: "Last Saturday and next Saturday." },
 

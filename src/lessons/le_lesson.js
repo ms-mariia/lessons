@@ -135,7 +135,7 @@ const LESSON = {
     {
       type: "dragwords", label: "speaking · dialogue", sticker: "speech",
       title: "Choosing a mascot",
-      instructions: "Max and Lena choose an animal for their science club poster. Put the words in the gaps. <b>Two words are extra.</b>",
+      instructions: "Max and Megan choose an animal for their science club poster. Put the words in the gaps. <b>Two words are extra.</b>",
       extra: ["lovely", "rare"],
       items: [
         "MAX: Blobfish are the [[worst]]. They’re [[even]] uglier than slugs!",

@@ -175,19 +175,19 @@ const LESSON = {
       type: "tf2", label: "reading · a message", sticker: "envelope",
       title: "Crazy week!",
       instructions: "Read the message. True or false? If it’s false, choose the correct sentence.",
-      text: `<div class="msg"><div class="from">Sofia · 9:42 PM</div>
+      text: `<div class="msg"><div class="from">Emma · 9:42 PM</div>
           <p>Hi! Sorry, I can’t meet on Wednesday. This week is crazy! On Monday I’m seeing the dentist after school, and on Tuesday I’m helping my aunt — she’s moving to a new apartment.</p>
           <p>On school days I usually get up at 6:30, have a quick shower and just have cereal for breakfast. But on Thursday our class is going on a trip to Chernihiv, and the bus leaves at 6:15! So I’m going to have an early night on Wednesday.</p>
           <p>On Friday Mom is working late, so she won’t bother to cook — we’re going to get takeout. Are you free on Saturday? Shall we go to the movies? I think the new comedy will be fun. I’ll call you tomorrow!</p></div>`,
       items: [
-        { q: "Sofia can meet her friend on Wednesday.", answer: false, fix: ["Sofia can meet on Friday.", "Sofia can’t meet on Wednesday.", "Sofia is going to the dentist on Wednesday."], fixAnswer: 1 },
+        { q: "Emma can meet her friend on Wednesday.", answer: false, fix: ["Emma can meet on Friday.", "Emma can’t meet on Wednesday.", "Emma is going to the dentist on Wednesday."], fixAnswer: 1 },
         { q: "She is seeing the dentist on Monday.", answer: true, fix: [], fixAnswer: 0 },
         { q: "Her aunt is moving to a new house in the country.", answer: false, fix: ["Her aunt is moving to a new apartment.", "Her aunt is visiting them.", "Her aunt is going on a trip."], fixAnswer: 0 },
         { q: "On school days she usually has a big breakfast.", answer: false, fix: ["She usually has eggs and toast.", "She doesn’t have breakfast.", "She usually just has cereal."], fixAnswer: 2 },
         { q: "The bus to Chernihiv leaves at 6:15.", answer: true, fix: [], fixAnswer: 0 },
         { q: "She is going to go to bed late on Wednesday.", answer: false, fix: ["She is going to have an early night.", "She is going to a party on Wednesday.", "She is staying at her aunt’s."], fixAnswer: 0 },
         { q: "On Friday they are going to eat takeout.", answer: true, fix: [], fixAnswer: 0 },
-        { q: "Sofia thinks the new comedy will be boring.", answer: false, fix: ["She doesn’t want to see it.", "She thinks it will be fun.", "She has already seen it."], fixAnswer: 1 }
+        { q: "Emma thinks the new comedy will be boring.", answer: false, fix: ["She doesn’t want to see it.", "She thinks it will be fun.", "She has already seen it."], fixAnswer: 1 }
       ]
     },
 

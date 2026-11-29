@@ -187,7 +187,7 @@ const LESSON = {
     {
       type: "gapfill", label: "grammar · past simple questions", sticker: "sailboat",
       title: "Interview with a sailor",
-      instructions: "You ask Olena about her sailing trip. Write the questions.",
+      instructions: "You ask Rachel about her sailing trip. Write the questions.",
       items: [
         { text: "Where [[did you go]] <span class=hint>(you / go)</span>? — To Greece. We sailed around the islands.", why: "Where + did + you + go." },
         { text: "How long [[did the trip take]] <span class=hint>(the trip / take)</span>? — Ten days.", why: "did + subject + infinitive." },

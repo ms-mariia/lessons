@@ -238,6 +238,26 @@ const LESSON = {
       ]
     },
 
+    {
+      type: "drill", label: "extra drill · automaticity", sticker: "stopwatch",
+      title: "Extra drill: twelve more, twice each",
+      instructions: "Write the answer and press <b>Enter</b>. Each one must be right <b>twice</b>.",
+      items: [
+        { cue: "ocean", prompt: "Atlantic", answers: ["the atlantic", "the atlantic ocean"] },
+        { cue: "country", prompt: "France", answers: ["france"] },
+        { cue: "mountains", prompt: "Rocky Mountains", answers: ["the rocky mountains", "the rockies"] },
+        { cue: "lake", prompt: "Lake Erie", answers: ["lake erie"] },
+        { cue: "river", prompt: "Mississippi", answers: ["the mississippi", "the mississippi river"] },
+        { cue: "state", prompt: "Hawaii", answers: ["hawaii"] },
+        { cue: "islands", prompt: "Philippines", answers: ["the philippines"] },
+        { cue: "square", prompt: "Times Square", answers: ["times square"] },
+        { cue: "museum", prompt: "Louvre", answers: ["the louvre"] },
+        { cue: "airport", prompt: "Heathrow Airport", answers: ["heathrow airport"] },
+        { cue: "building", prompt: "Empire State Building", answers: ["the empire state building"] },
+        { cue: "group", prompt: "poor (people)", answers: ["the poor"] }
+      ]
+    },
+
     /* ================= 8 · WRITING ================= */
     { type: "part", n: "08", icon: "pencil", title: "Writing", text: "Be a tour guide." },
 

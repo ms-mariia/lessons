@@ -260,6 +260,26 @@ const LESSON = {
       ]
     },
 
+    {
+      type: "drill", label: "extra drill · automaticity", sticker: "stopwatch",
+      title: "Extra drill: twelve more, twice each",
+      instructions: "Write the answer and press <b>Enter</b>. Each one must be right <b>twice</b>.",
+      items: [
+        { cue: "the?", prompt: "___ moon", answers: ["the moon", "the"] },
+        { cue: "the?", prompt: "watch ___ TV", answers: ["watch tv", "tv"] },
+        { cue: "the?", prompt: "have ___ dinner", answers: ["have dinner", "dinner"] },
+        { cue: "the?", prompt: "go to ___ bed", answers: ["go to bed", "bed"] },
+        { cue: "🇺🇸 the?", prompt: "be in ___ hospital", answers: ["be in the hospital", "in the hospital", "the hospital", "the"] },
+        { cue: "the?", prompt: "___ most people", answers: ["most people", "most"] },
+        { cue: "the?", prompt: "I love ___ music", answers: ["i love music", "music"] },
+        { cue: "the?", prompt: "___ music in this café is loud", answers: ["the music", "the"] },
+        { cue: "the?", prompt: "open your books to ___ page 20", answers: ["page 20", "open your books to page 20"] },
+        { cue: "the?", prompt: "___ same color", answers: ["the same color", "the same", "the"] },
+        { cue: "the?", prompt: "stars in ___ space", answers: ["stars in space", "space"] },
+        { cue: "the?", prompt: "go to ___ college", answers: ["go to college", "college"] }
+      ]
+    },
+
     /* ================= 8 · WRITING ================= */
     { type: "part", n: "08", icon: "pencil", title: "Writing", text: "A perfect day off." },
 

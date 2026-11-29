@@ -130,7 +130,7 @@ const LESSON = {
       type: "mcq", label: "NMT · Task 5 · text 1", sticker: "puzzle",
       title: "Volunteer weekend",
       instructions: `Read the text. For each gap choose A, B, C or D.
-        <div class="cloze">Last Saturday our class <b>23</b> ______ some volunteer work at the animal shelter. At first we <b>24</b> ______ a lot of noise and the dogs got nervous, but then we calmed down. We <b>25</b> ______ the dogs for a walk and helped clean their cages. My friend Sasha <b>26</b> ______ friends with an old dog called Bruno. Before we left, we <b>27</b> ______ a plan to come back every month.</div>`,
+        <div class="cloze">Last Saturday our class <b>23</b> ______ some volunteer work at the animal shelter. At first we <b>24</b> ______ a lot of noise and the dogs got nervous, but then we calmed down. We <b>25</b> ______ the dogs for a walk and helped clean their cages. My friend Taylor <b>26</b> ______ friends with an old dog called Bruno. Before we left, we <b>27</b> ______ a plan to come back every month.</div>`,
       items: [
         { q: "<b>23</b>", options: ["A made", "B did", "C took", "D had"], answer: 1 },
         { q: "<b>24</b>", options: ["A made", "B did", "C had", "D got"], answer: 0 },

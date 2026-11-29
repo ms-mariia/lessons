@@ -231,7 +231,7 @@ const LESSON = {
       instructions: "Choose <b>make, do</b> or <b>take</b> and put it in the form in brackets.",
       items: [
         { text: "Oh no! I [[have made|'ve made]] a mistake." + H("present perfect"), why: "make a mistake; result now → have made." },
-        { text: "Lena [[took]] a great photo of me yesterday." + H("past"), why: "take a photo; yesterday → took." },
+        { text: "Megan [[took]] a great photo of me yesterday." + H("past"), why: "take a photo; yesterday → took." },
         { text: "I [[haven't done|have not done]] my homework yet." + H("present perfect −"), why: "do homework; yet → haven’t done." },
         { text: "We [[made]] friends with two girls from Canada last summer." + H("past"), why: "make friends; last summer → made." },
         { text: "You look tired. [[Take]] a break!", why: "take a break." },
@@ -315,7 +315,7 @@ const LESSON = {
         { label: "make / do / take — twice", pattern: "\\b(make|makes|made|making|does|did|done|doing|take|takes|took|taken|taking)\\b", min: 2 },
         { label: "at least 6 sentences", sentences: 6 }
       ],
-      sample: "I’ve lived in my apartment since I was five. I started school ten years ago. I’ve known my best friend Dasha for seven years — we made friends on the first day of school. I’ve studied English since 2019. Last summer I took a lot of photos at the sea. I haven’t made up my mind about my future job yet, but I always do my best."
+      sample: "I’ve lived in my apartment since I was five. I started school ten years ago. I’ve known my best friend Chloe for seven years — we made friends on the first day of school. I’ve studied English since 2019. Last summer I took a lot of photos at the sea. I haven’t made up my mind about my future job yet, but I always do my best."
     },
 
     /* ================= 9 · SELF-CHECK ================= */

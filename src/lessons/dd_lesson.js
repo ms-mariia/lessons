@@ -190,7 +190,7 @@ const LESSON = {
         { q: "Sailors ___ that the sea was full of monsters.", options: ["used to believe", "would believe", "both are correct"], answer: 0 },
         { q: "Scientists ___ the wreck of the Titanic in 1985.", options: ["used to find", "would find", "found"], answer: 2 },
         { q: "On Saturday mornings we ___ up early and walk to the harbour.", options: ["used to get", "would get", "both are correct"], answer: 2 },
-        { q: "My mum ___ a little boat, but she sold it last year.", options: ["used to own", "would own", "both are correct"], answer: 0 },
+        { q: "My mom ___ a little boat, but she sold it last year.", options: ["used to own", "would own", "both are correct"], answer: 0 },
         { q: "I ___ to the aquarium three times last year.", options: ["used to go", "would go", "went"], answer: 2 },
         { q: "In the evenings, my grandma ___ us stories about shipwrecks.", options: ["used to tell", "would tell", "both are correct"], answer: 2 },
         { q: "I ___ the names of all the fish in the aquarium.", options: ["used to know", "would know", "both are correct"], answer: 0 },

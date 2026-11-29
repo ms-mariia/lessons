@@ -493,7 +493,7 @@ const LESSON = {
           <div>Is that your bike? Can I <b>have a go</b>? (= try it, ride it)</div>
           <div>Bye! <b>Have a good trip</b>! (somebody is going away)</div>
           <div>Do you <b>have a moment</b>? Can I <b>have a word</b> with you? (= talk to you)</div>
-          <div>We always <b>have a good time</b> at Lena’s parties. (= have fun)</div>
+          <div>We always <b>have a good time</b> at Megan’s parties. (= have fun)</div>
           <div>I want to learn to ski, but I don’t <b>have the time</b>.</div>
           <div>I’m going to <b>have my hair cut</b> on Saturday.</div>
         </div>`
@@ -560,7 +560,7 @@ const LESSON = {
         { text: "We [[have]] English on Mondays and Wednesdays.", why: "we → have." },
         { text: "Our school [[has]] a big gym.", why: "our school = it → has." },
         { text: "What time [[do]] you have lunch?", why: "you → do." },
-        { text: "Masha always [[has]] a shower in the evening.", why: "she → has." },
+        { text: "Lily always [[has]] a shower in the evening.", why: "she → has." },
         { text: "I [[don't|do not]] have time today. Sorry!", why: "I → don’t have." },
         { text: "The museum isn’t free. You [[have]] to pay $10.", why: "have to = must." }
       ]
@@ -613,7 +613,7 @@ const LESSON = {
         { q: `<div class="notice"><b>12 · CAFÉ ROSA</b><br>Have breakfast with us! Pancakes + hot chocolate — $6 until 11 a.m.</div>`, options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 0 },
         { q: `<div class="notice"><b>13 · LOST!</b><br>Black phone with a red case. Please bring it to Max in Room 12.</div>`, options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 2 },
         { q: `<div class="notice"><b>14 · SCHOOL LIBRARY</b><br>Please don’t talk on the phone or speak loudly. People are reading.</div>`, options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 3 },
-        { q: `<div class="notice"><b>15 · PARTY TIME!</b><br>Lena is having a birthday party on Saturday at 5. Bring your swimsuit — the party is next to her pool!</div>`, options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 4 },
+        { q: `<div class="notice"><b>15 · PARTY TIME!</b><br>Megan is having a birthday party on Saturday at 5. Bring your swimsuit — the party is next to her pool!</div>`, options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 4 },
         { q: `<div class="notice"><b>16 · DR. BROWN, DENTIST</b><br>No appointments on Fridays. Please call on Monday.</div>`, options: ["A", "B", "C", "D", "E", "F", "G", "H"], answer: 5 }
       ]
     },
@@ -655,6 +655,26 @@ const LESSON = {
         { cue: "say it", prompt: "you want to see a new phone", answers: ["Can I have a look?", "Can I have a look"] },
         { cue: "have to", prompt: "you / pay / $10", answers: ["You have to pay $10.", "You have to pay 10 dollars."] },
         { cue: "?", prompt: "what time / you / have / dinner", answers: ["What time do you have dinner?"] }
+      ]
+    },
+
+    {
+      type: "drill", label: "extra drill · automaticity", sticker: "stopwatch",
+      title: "Extra drill: twelve more, twice each",
+      instructions: "Write the answer and press <b>Enter</b>. Each one must be right <b>twice</b>.",
+      items: [
+        { cue: "have or has?", prompt: "I ___ a shower every morning", answers: ["have"] },
+        { cue: "have or has?", prompt: "she ___ two brothers", answers: ["has"] },
+        { cue: "?", prompt: "you / have / a pet", answers: ["do you have a pet"] },
+        { cue: "−", prompt: "he / not / have / a car", answers: ["he does not have a car"] },
+        { cue: "have + meal", prompt: "___ breakfast", answers: ["have", "have breakfast"] },
+        { cue: "have a…", prompt: "have a good ___! (party)", answers: ["time", "have a good time"] },
+        { cue: "have a…", prompt: "have a ___ at this photo", answers: ["look"] },
+        { cue: "past", prompt: "have →", answers: ["had"] },
+        { cue: "?", prompt: "what time / you / have / lunch", answers: ["what time do you have lunch"] },
+        { cue: "has", prompt: "she / have / long hair", answers: ["she has long hair"] },
+        { cue: "have a…", prompt: "have a ___ in the pool", answers: ["swim"] },
+        { cue: "−", prompt: "we / not / have / homework today", answers: ["we do not have homework today"] }
       ]
     },
 
