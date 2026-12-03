@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Boss level</title>
+<title>Final test</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&family=Mulish:wght@400;500;600;700;800&family=Silkscreen&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=Reddit+Mono:wght@400;600&display=swap" rel="stylesheet">
 <!-- LESSON TEMPLATE: edit only the LESSON object. Emoji names → assets/emoji/<name>.png -->
 <style>
   /* ===== Deep Dive · ocean theme ===== */
@@ -288,17 +288,14 @@
 
   /* ---- word-order slots (fixed colours for the whole lesson) ---- */
   :root{
-    --paper:#FFFFFF; --ink:#1A1433; --muted:#5B5577; --line:rgba(26,20,51,.15);
-    --accent:#FF4FA3; --accent2:#2DB7F5; --sand:#FFD93D; --soft:#F1EEFB; --ice:#F8F6FE;
-    --light:#FFFFFF; --lightmuted:#CFC8F0;
-    --head:"Pixelify Sans",system-ui,sans-serif; --mono:"Silkscreen",ui-monospace,Menlo,monospace; --body:"Mulish",system-ui,sans-serif;
+    --paper:#FFFDF7; --ink:#14332A; --muted:#55685F; --line:rgba(20,51,42,.15);
+    --accent:#B23A48; --accent2:#2F6F57; --sand:#D9A93E; --soft:#F3EFE2; --ice:#FBF9F1;
+    --light:#17141F; --lightmuted:#5E5870;
+    --head:"Instrument Serif",Georgia,serif; --mono:"Reddit Mono",ui-monospace,Menlo,monospace; --body:"Inter Tight",system-ui,sans-serif;
   }
   .c-qw{--c:#55627A} .c-aux{--c:#1E9BD7} .c-who{--c:#7A5AF8} .c-does{--c:#FF5A1F}
-  html{background:#2A1F5C}
-  body{background-color:#2A1F5C;background-image:
-    linear-gradient(rgba(255,255,255,.05) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.05) 2px,transparent 2px),
-    radial-gradient(circle at 15% 20%,#FFD93D 0 2px,transparent 3px),radial-gradient(circle at 70% 60%,#FF4FA3 0 2px,transparent 3px),radial-gradient(circle at 40% 85%,#2DB7F5 0 2px,transparent 3px);
-    background-size:32px 32px,32px 32px,260px 260px,210px 210px,300px 300px}
+  html{background:#EDE8D8}
+  body{background-color:#EDE8D8;background-image:radial-gradient(rgba(20,51,42,.07) 1px,transparent 1.2px),repeating-linear-gradient(135deg,rgba(217,169,62,.06) 0 2px,transparent 2px 18px);background-size:16px 16px,auto}
   body::before{display:none}
   .bubbles{display:none}
   h1{font-family:var(--head);font-weight:400;font-size:clamp(40px,10vw,86px);line-height:1.05;letter-spacing:-.02em;color:var(--ink);letter-spacing:-.02em}
@@ -398,27 +395,33 @@
 
   
 
-  /* ---- Boss level: pixel game ---- */
-  .hero{color:var(--light)}
-  h1{color:#fff;font-weight:700;font-size:clamp(56px,14vw,124px);line-height:.95;letter-spacing:.01em;text-shadow:5px 5px 0 var(--accent),10px 10px 0 rgba(0,0,0,.35)}
-  h1 em{font-style:normal;color:var(--sand);-webkit-text-fill-color:var(--sand);background:none;text-shadow:5px 5px 0 var(--accent2),10px 10px 0 rgba(0,0,0,.35)}
-  .sub{color:var(--lightmuted)}
-  .kicker{background:var(--sand);border-color:var(--sand);color:var(--ink);border-radius:0;font-size:12px;box-shadow:4px 4px 0 var(--accent)}
-  .part h2{color:#fff;font-weight:700} .part p{color:var(--lightmuted)} .part .pn{color:var(--sand)}
-  .part .pi{border-radius:0;box-shadow:4px 4px 0 var(--accent)}
-  .page-foot,.page-foot a{color:var(--lightmuted)}
-  h2.t{font-weight:700}
-  .card{border-radius:0;border:4px solid var(--ink);box-shadow:8px 8px 0 rgba(0,0,0,.4)}
-  .card:nth-of-type(odd){box-shadow:8px 8px 0 var(--accent)} .card:nth-of-type(3n){box-shadow:8px 8px 0 var(--accent2)}
-  .progress{border-radius:0!important;border:3px solid var(--ink)}
-  .bar i{background:repeating-linear-gradient(90deg,var(--accent) 0 10px,#FF86C2 10px 14px)!important}
-  .opt{border-radius:0;border-width:2px}
-  .opt.sel{background:var(--ink);border-color:var(--ink)}
-  .chip{border-radius:0;box-shadow:3px 3px 0 var(--accent)}
-  .photo{border-radius:0;border:3px solid var(--ink)}
-  .ln b.dot{border-radius:0}
+  /* ---- Final test: certificate / report card ---- */
+  h1{font-weight:400;letter-spacing:-.01em;font-size:clamp(58px,14vw,124px);line-height:.92}
+  h1 em{font-style:italic;color:var(--accent);-webkit-text-fill-color:var(--accent);background:none}
+  .hero{position:relative}
+  .hero::after{content:"FINAL";position:absolute;right:4%;top:6px;width:86px;height:86px;border-radius:50%;display:grid;place-items:center;
+    font:700 13px/1 var(--mono);letter-spacing:.14em;color:#fff;background:radial-gradient(circle,var(--sand) 0 58%,#B98A25 60% 64%,var(--sand) 66%);box-shadow:0 0 0 4px rgba(217,169,62,.35);transform:rotate(-12deg)}
+  .kicker{background:var(--accent2);border-color:var(--accent2);color:#fff}
+  .part h2,h2.t{font-weight:400;letter-spacing:0}
+  h2.t{font-size:30px}
+  .part .pn{color:var(--accent)}
+  .card{border-radius:4px;border:1.5px solid var(--ink);outline:1px solid rgba(20,51,42,.35);outline-offset:-7px;box-shadow:0 12px 28px rgba(20,51,42,.12)}
+  .ln b.dot{background:var(--accent2)} .ln:nth-child(2) b.dot{background:var(--accent)} .ln:nth-child(3) b.dot{background:var(--ink)} .ln:nth-child(4) b.dot{background:#B98A25}
   .ln .dot{color:#fff!important}
-  button.btn,.btn{border-radius:0!important}
+  .opt.sel{background:var(--accent2);border-color:var(--accent2)}
+  .chip{box-shadow:0 3px 0 var(--sand)}
+  .ff{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin:8px 0 12px}
+  .ff div{background:#fff;border:1px solid var(--line);border-radius:4px;padding:10px 12px;font-size:15px;line-height:1.5}
+  .ff div b.t{display:block;font:400 22px var(--head);color:var(--accent);margin-bottom:2px}
+  .art{background:#fff;border:1px solid var(--line);padding:14px 16px;font-size:15.5px;line-height:1.7;margin:6px 0 12px}
+  .art h4{font:400 26px var(--head);margin:0 0 6px;color:var(--accent2)}
+  .art p{margin:0 0 10px}
+  .notice{background:#fff;border:1.5px dashed rgba(20,51,42,.35);border-radius:4px;padding:10px 12px;margin:4px 0;font-size:15px;line-height:1.5}
+  .notice b{font:400 20px var(--head);display:block}
+  .choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:6px;margin:8px 0 12px}
+  .choices div{background:var(--soft);border-radius:4px;padding:6px 10px;font-size:14.5px}
+  .choices div b{color:var(--accent);margin-right:6px}
+  .timer-note{display:inline-block;background:var(--sand);color:var(--ink);font:600 13px var(--mono);padding:3px 10px;border-radius:3px;margin:2px 0 8px}
 /* hearts-v1 */.drill .dots{display:flex;gap:6px;flex-wrap:wrap;align-items:center}.drill .dots i,.drill .dots i.half,.drill .dots i.full{flex:none;width:19px;height:17px;border:0!important;border-radius:0;transform:none!important;animation:none!important;transition:background .3s ease;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 22'%3E%3Cpath d='M12 21.4 10.6 20C5.4 15.4 2 12.3 2 8.5 2 5.4 4.4 3 7.5 3c1.7 0 3.4.8 4.5 2.1C13.1 3.8 14.8 3 16.5 3 19.6 3 22 5.4 22 8.5c0 3.8-3.4 6.9-8.6 11.5L12 21.4z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 22'%3E%3Cpath d='M12 21.4 10.6 20C5.4 15.4 2 12.3 2 8.5 2 5.4 4.4 3 7.5 3c1.7 0 3.4.8 4.5 2.1C13.1 3.8 14.8 3 16.5 3 19.6 3 22 5.4 22 8.5c0 3.8-3.4 6.9-8.6 11.5L12 21.4z'/%3E%3C/svg%3E") center/contain no-repeat;background:rgba(255,255,255,.26)}.drill .dots i.half{background:linear-gradient(90deg,#FF5C8A 50%,rgba(255,255,255,.26) 50%)}.drill .dots i.full{background:#FF5C8A}</style>
 </head>
 <body>
@@ -436,7 +439,7 @@
   <div class="progress" aria-live="polite">
     <span class="lbl">score</span><span><b id="pScore">0</b>/<b id="pTotal">0</b></span>
     <div class="bar"><i id="pBar"></i></div>
-    <span class="fx" title="Mistakes you fixed yourself"><img src="assets/emoji/star.png" alt=""> <b id="pFix">0</b></span>
+    <span class="fx" title="Mistakes you fixed yourself"><img src="../assets/emoji/star.png" alt=""> <b id="pFix">0</b></span>
   </div>
 
   <main id="lesson"></main>
@@ -456,195 +459,166 @@
    gapfill: items as "text [[answer // hint]]" or { text, why }
    tf2:     { q, answer: true/false, fix: [options], fixAnswer }
    ===================================================================== */
-const IMG = f => "assets/img/" + f;
+const IMG = f => "../assets/img/" + f;
 const H = v => ` <span class=hint>(${v})</span>`;
+const L8 = ["A", "B", "C", "D", "E", "F", "G", "H"];
+const N = (t, b) => `<div class="notice"><b>${t}</b>${b}</div>`;
 const LESSON = {
-  id: "boss-level-checkpoint1-past-tenses",
-  kicker: "checkpoint · was / did / was doing / used to / have done",
-  titleHTML: 'Boss <em>level</em>',
-  title: "Boss level",
-  subtitle: "Six levels, one boss. Everything we’ve done about the past — can you clear them all?",
-  stickers: ["joystick", "trophy"],
-  confetti: ["joystick", "trophy", "star", "sparkles", "zap"],
+  id: "final-evuel39-40-egiu10-12-94",
+  kicker: "final test · go and do · the past · how often · 20 sentences",
+  titleHTML: 'Final <em>test</em>',
+  title: "Final test · go and do, past simple, how often",
+  subtitle: "Three topics in one test: go and do, where were you?, how often. Twenty sentences, short texts and writing.",
+  stickers: ["trophy", "clipboard"],
+  confetti: ["trophy", "star", "sparkles", "check", "medal"],
 
   sections: [
 
-    /* ================= START ================= */
-    { type: "part", n: "00", icon: "joystick", title: "Press start", text: "Warm up your story brain." },
+    { type: "part", n: "01", icon: "speech", title: "Warm-up", text: "Talk about each photo." },
 
     {
-      type: "rule", label: "warm-up · tell the story", sticker: "joystick",
-      title: "What happened?",
+      type: "rule", label: "speaking · look and talk", sticker: "speech",
+      title: "Last weekend",
       html: `
         <div class="photos">
-          <figure class="photo"><img loading="lazy" alt="People with umbrellas in a narrow street on a rainy day" src="${IMG("rain.jpg")}"><figcaption><b>A</b><small>Photo: David Kernan · CC BY 4.0 · Wikimedia Commons</small></figcaption></figure>
-          <figure class="photo"><img loading="lazy" alt="A woman lying on a pier reading a book next to her bike" src="${IMG("readingbike.jpg")}"><figcaption><b>B</b><small>Photo: Jules Verne Times Two · CC BY-SA 4.0 · Wikimedia Commons</small></figcaption></figure>
+          <figure class="photo"><img loading="lazy" alt="An outdoor swimming pool with mountains behind it" src="${IMG("pool.jpg")}"><figcaption><b>A</b><small>Photo: Bernard Gagnon · CC BY-SA 4.0 · Wikimedia Commons</small></figcaption></figure>
+          <figure class="photo"><img loading="lazy" alt="People skating on an outdoor ice rink in the evening" src="${IMG("rink.jpg")}"><figcaption><b>B</b><small>Photo: Dori · CC BY-SA 3.0 US · Wikimedia Commons</small></figcaption></figure>
         </div>
         <ol class="qs">
-          <li>A: It <b>was raining</b>. What <b>were</b> the people <b>doing</b>? What <b>happened</b> next? Tell a story in 4 sentences.</li>
-          <li>B: Where <b>was</b> she? How <b>did</b> she <b>get</b> there? What <b>was</b> she <b>reading</b> when her phone <b>rang</b>?</li>
-          <li>Have you <b>ever</b> read a book outside? When <b>did</b> you last <b>get</b> caught in the rain?</li>
+          <li>A: How <b>often</b> do you go swimming? When <b>did</b> you last <b>go</b>?</li>
+          <li>B: <b>Did</b> you go skating last winter? Who <b>were</b> you with?</li>
+          <li>Where <b>were</b> you last Saturday? What <b>did</b> you <b>do</b>?</li>
         </ol>`
     },
 
-    /* ================= LEVEL 1 ================= */
-    { type: "part", n: "01", icon: "star", title: "Level 1 · was / were", text: "Easy start." },
+    { type: "part", n: "02", icon: "openbook", title: "Words", text: "go or do? · how often?" },
 
     {
-      type: "gapfill", label: "level 1 · was or were", sticker: "star",
+      type: "sort", label: "vocabulary · go or do?", sticker: "openbook",
+      title: "Go or do?",
+      instructions: "Which verb goes with each phrase?",
+      categories: [
+        { name: "go", words: ["swimming", "skating", "home", "out", "shopping"] },
+        { name: "do", words: ["homework", "the dishes", "the laundry", "exercise", "nothing"] }
+      ]
+    },
+
+    {
+      type: "mcq", label: "vocabulary · how often", sticker: "calendar",
+      title: "Which one is right?",
+      instructions: "Choose the correct sentence.",
+      items: [
+        { q: "always", options: ["I always am late.", "I am always late.", "Always I am late."], answer: 1 },
+        { q: "usually", options: ["We usually go swimming on Fridays.", "We go usually swimming on Fridays.", "We go swimming usually on Fridays."], answer: 0 },
+        { q: "never", options: ["She never does the dishes.", "She does never the dishes.", "She does the dishes never."], answer: 0 },
+        { q: "often", options: ["Do often you go out?", "Do you go often out?", "Do you often go out?"], answer: 2 },
+        { q: "once a week", options: ["I go once a week skating.", "I go skating once a week.", "I once a week go skating."], answer: 1 },
+        { q: "hardly ever", options: ["My dad hardly ever does the laundry.", "My dad does hardly ever the laundry.", "Hardly ever my dad does the laundry."], answer: 0 }
+      ]
+    },
+
+    { type: "part", n: "03", icon: "pencil", title: "20 sentences", text: "Ten gaps + ten mistakes." },
+
+    {
+      type: "gapfill", label: "20 sentences · part 1", sticker: "pencil",
       title: "Where were you?",
-      instructions: "Write <b>was</b>, <b>were</b>, <b>wasn’t</b> or <b>weren’t</b>.",
+      instructions: "Write <b>was</b>, <b>were</b>, <b>did</b>, <b>didn’t</b> or the past simple of the verb.",
       items: [
-        { text: "I [[was]] at home all day yesterday.", why: "I → was." },
-        { text: "My friends [[were]] at the mall.", why: "they → were." },
-        { text: "[[Were]] you tired after the trip?", why: "you → Were…?" },
-        { text: "The movie [[wasn’t|wasnt|was not]] good, so we left early." + H("−"), why: "it → wasn’t." },
-        { text: "Where [[were]] you at 8 o’clock last night?", why: "you → were." },
-        { text: "The tickets [[weren’t|werent|were not]] expensive — only $5." + H("−"), why: "they → weren’t." },
-        { text: "It [[was]] cold, and the streets [[were]] empty.", why: "it → was, streets → were." },
-        { text: "“Was Emma at school?” — “No, she [[wasn’t|wasnt]].”", why: "short answer: No, she wasn’t." }
+        { text: "I [[was]] at home yesterday.", why: "I → was." },
+        { text: "My parents [[were]] at work.", why: "they → were." },
+        { text: "We [[went]] swimming last Saturday." + H("go"), why: "go → went." },
+        { text: "[[Did]] you do your homework?", why: "Did + verb?" },
+        { text: "No, I [[didn’t|didnt|did not]]. I was too tired.", why: "short answer: No, I didn’t." },
+        { text: "My sister [[did]] the dishes after dinner." + H("do"), why: "do → did." },
+        { text: "Where [[were]] you at 8 o’clock?", why: "you → were." },
+        { text: "We [[didn’t|didnt|did not]] go out — it was raining.", why: "didn’t + verb." },
+        { text: "Tyler [[came]] home very late." + H("come"), why: "come → came." },
+        { text: "It [[wasn’t|wasnt|was not]] cold, so we went skating outside." + H("−"), why: "it → wasn’t." }
       ]
     },
 
-    /* ================= LEVEL 2 ================= */
-    { type: "part", n: "02", icon: "zap", title: "Level 2 · past simple", text: "Regular, irregular, did / didn’t." },
-
     {
-      type: "mcq", label: "level 2 · past simple", sticker: "zap",
-      title: "What did you do?",
-      instructions: "Choose the correct option.",
-      items: [
-        { q: "Last weekend we ___ a movie at home.", options: ["watch", "watched", "watching"], answer: 1 },
-        { q: "My dad ___ me a new phone for my birthday.", options: ["buyed", "bought", "buys"], answer: 1 },
-        { q: "I ___ to the party. I was sick.", options: ["didn’t go", "didn’t went", "don’t went"], answer: 0 },
-        { q: "___ you see Jake yesterday?", options: ["Were", "Do", "Did"], answer: 2 },
-        { q: "What time ___ home?", options: ["did you get", "did you got", "you got"], answer: 0 },
-        { q: "She ___ her keys and couldn’t get in.", options: ["losed", "lost", "lose"], answer: 1 },
-        { q: "We ___ pizza and ___ board games.", options: ["eat … play", "ate … played", "ate … plaied"], answer: 1 },
-        { q: "“Did you like the concert?” — “Yes, I ___.”", options: ["liked", "was", "did"], answer: 2 }
-      ]
-    },
-
-    /* ================= LEVEL 3 ================= */
-    { type: "part", n: "03", icon: "rewind", title: "Level 3 · was doing or did?", text: "Background vs. the event." },
-
-    {
-      type: "gapfill", label: "level 3 · past continuous or past simple", sticker: "rewind",
-      title: "The worst Monday",
-      instructions: "Write the verb in the past continuous (<b>was / were + -ing</b>) or the past simple.",
-      items: [
-        { text: "On Monday morning it [[was raining]] really hard." + H("rain"), why: "background → was raining." },
-        { text: "I [[was running]] to the bus stop when I fell into a puddle." + H("run"), why: "background action → was running." },
-        { text: "While I [[was cleaning]] my shoes, the bus left!" + H("clean"), why: "while → past continuous." },
-        { text: "So I [[called]] my mom." + H("call"), why: "one event → past simple." },
-        { text: "She [[was driving]] to work, so she couldn’t answer." + H("drive"), why: "in progress → was driving." },
-        { text: "When I finally [[got]] to school, the lesson had already started." + H("get"), why: "when + event → got." },
-        { text: "My classmates [[were writing]] a test when I walked in." + H("write"), why: "background → were writing." },
-        { text: "The teacher [[looked]] at me and smiled: “Nice shoes!”" + H("look"), why: "short action → looked." }
-      ]
-    },
-
-    /* ================= LEVEL 4 ================= */
-    { type: "part", n: "04", icon: "rewind", title: "Level 4 · used to", text: "Then — but not now." },
-
-    {
-      type: "correct", label: "level 4 · used to", sticker: "rewind",
-      title: "Then and now",
-      instructions: "Write a sentence with <b>used to</b> or <b>didn’t use to</b>. Follow the example in brackets.",
-      items: [
-        { wrong: "I had long hair when I was little. (I used to…)", answers: ["I used to have long hair."] },
-        { wrong: "We lived in a small apartment. Now we live in a house. (We used to…)", answers: ["We used to live in a small apartment."] },
-        { wrong: "My brother didn't like vegetables. Now he loves them. (My brother didn't…)", answers: ["My brother didn't use to like vegetables.", "My brother did not use to like vegetables."] },
-        { wrong: "My parents went dancing every Saturday. (My parents used to…)", answers: ["My parents used to go dancing every Saturday."] },
-        { wrong: "Ask your grandma: play outside a lot? (Did you…)", answers: ["Did you use to play outside a lot?"] },
-        { wrong: "I was afraid of the dark. Now I'm not. (I used to…)", answers: ["I used to be afraid of the dark."] }
-      ]
-    },
-
-    /* ================= LEVEL 5 ================= */
-    { type: "part", n: "05", icon: "shooting-star", title: "Level 5 · have you ever…?", text: "Present perfect: experiences, been / gone." },
-
-    {
-      type: "mcq", label: "level 5 · present perfect", sticker: "shooting-star",
-      title: "Life so far",
-      instructions: "Choose the correct option.",
-      items: [
-        { q: "___ you ever ___ sushi?", options: ["Did … eat", "Have … eaten", "Have … ate"], answer: 1 },
-        { q: "I ___ to London. I’d love to go!", options: ["have never been", "have never gone", "never was"], answer: 0 },
-        { q: "“Where’s Chloe?” — “She ___ to the store. She’ll be back soon.”", options: ["has been", "has gone", "went"], answer: 1 },
-        { q: "My mom ___ three books this month.", options: ["has read", "has readed", "have read"], answer: 0 },
-        { q: "“Have you finished your homework?” — “No, I ___.”", options: ["didn’t", "haven’t", "hasn’t"], answer: 1 },
-        { q: "This is the best pizza I’ve ever ___.", options: ["eat", "ate", "eaten"], answer: 2 },
-        { q: "___ your brother ever ___ a horse?", options: ["Has … ridden", "Have … ridden", "Has … rode"], answer: 0 },
-        { q: "We ___ that movie twice. Let’s watch something else.", options: ["saw yet", "have seen", "has seen"], answer: 1 }
-      ]
-    },
-
-    /* ================= LEVEL 6 ================= */
-    { type: "part", n: "06", icon: "calendar", title: "Level 6 · for, since, ago", text: "Then & Now — perfect or past?" },
-
-    {
-      type: "gapfill", label: "level 6 · perfect or past", sticker: "calendar",
-      title: "How long?",
-      instructions: "Write <b>for</b>, <b>since</b> or <b>ago</b> — or the correct verb form.",
-      items: [
-        { text: "I’ve known my best friend [[since]] first grade.", why: "since + a point in time." },
-        { text: "We’ve lived here [[for]] six years.", why: "for + a period." },
-        { text: "I met her three years [[ago]].", why: "time + ago → past simple." },
-        { text: "My cousin has had a dog [[since]] 2022.", why: "since + year." },
-        { text: "How long [[have you had]] your phone?" + H("you / have"), why: "how long → have you had." },
-        { text: "I [[got]] it two months ago." + H("get"), why: "ago → past simple." },
-        { text: "Megan [[has been]] sick since Monday." + H("be"), why: "since → has been." },
-        { text: "When [[did you start]] learning English?" + H("you / start"), why: "when…? → past simple." }
-      ]
-    },
-
-    /* ================= BOSS ================= */
-    { type: "part", n: "07", icon: "trophy", title: "The boss", text: "Ten mistakes. One shot each. Fix them all!" },
-
-    {
-      type: "correct", label: "boss · fix it", sticker: "trophy",
-      title: "Defeat the boss",
+      type: "correct", label: "20 sentences · part 2", sticker: "tools",
+      title: "Find and fix the mistake",
       instructions: "Each sentence has <b>one</b> mistake. Write the correct sentence.",
       items: [
-        { wrong: "We was at the beach last summer.", answers: ["We were at the beach last summer."] },
-        { wrong: "Did you went to the party?", answers: ["Did you go to the party?"] },
-        { wrong: "I didn't saw the message.", answers: ["I didn't see the message.", "I did not see the message."] },
-        { wrong: "While I watched TV, the lights went out.", answers: ["While I was watching TV, the lights went out."] },
-        { wrong: "My grandpa use to work on a farm.", answers: ["My grandpa used to work on a farm."] },
-        { wrong: "I have seen this movie last week.", answers: ["I saw this movie last week."] },
-        { wrong: "She has gone to Paris twice — she loved it!", answers: ["She has been to Paris twice — she loved it!", "She has been to Paris twice - she loved it!", "She has been to Paris twice, she loved it!"] },
-        { wrong: "I have lived here since five years.", answers: ["I have lived here for five years.", "I've lived here for five years."] },
-        { wrong: "We moved here before two years.", answers: ["We moved here two years ago."] },
-        { wrong: "Have you ever ate octopus?", answers: ["Have you ever eaten octopus?"] }
+        { wrong: "I goed to the mall yesterday.", answers: ["I went to the mall yesterday."] },
+        { wrong: "Did you went out last night?", answers: ["Did you go out last night?"] },
+        { wrong: "We was at the pool.", answers: ["We were at the pool."] },
+        { wrong: "She didn't did her homework.", answers: ["She didn't do her homework.", "She did not do her homework."] },
+        { wrong: "Let's go to shopping!", answers: ["Let's go shopping!"] },
+        { wrong: "I make my homework every day.", answers: ["I do my homework every day."] },
+        { wrong: "He goes often to the gym.", answers: ["He often goes to the gym."] },
+        { wrong: "I always am hungry after school.", answers: ["I am always hungry after school.", "I'm always hungry after school."] },
+        { wrong: "Where you were on Sunday?", answers: ["Where were you on Sunday?"] },
+        { wrong: "We didn't went skating.", answers: ["We didn't go skating.", "We did not go skating."] }
       ]
     },
 
-    /* ================= SPEED ================= */
-    { type: "part", n: "08", icon: "stopwatch", title: "Bonus round", text: "Irregular verbs — fast!" },
+    { type: "part", n: "04", icon: "clipboard", title: "Exam practice", text: "Short texts — NMT Task 3." },
 
     {
-      type: "drill", label: "bonus · irregular verbs", sticker: "stopwatch",
-      title: "Twelve verbs, twice each",
-      instructions: "Write <b>past simple + V3</b> with a space (go → <i>went gone</i>) and press <b>Enter</b>.",
+      type: "mcq", label: "NMT Task 3 · short texts", sticker: "clipboard",
+      title: "What is it about?",
+      instructions: `Read the texts. Match choices (A–H) to (1–6). There are two choices you do not need to use.
+        <div class="choices">
+          <div><b>A</b>a place that is closed for one day</div>
+          <div><b>B</b>a lost pet</div>
+          <div><b>C</b>a free lesson</div>
+          <div><b>D</b>a change of time</div>
+          <div><b>E</b>a rule about phones</div>
+          <div><b>F</b>a birthday party</div>
+          <div><b>G</b>something for sale</div>
+          <div><b>H</b>a job for students</div>
+        </div>`,
       items: [
-        { cue: "verb", prompt: "go →", answers: ["went gone"] },
-        { cue: "verb", prompt: "see →", answers: ["saw seen"] },
-        { cue: "verb", prompt: "eat →", answers: ["ate eaten"] },
-        { cue: "verb", prompt: "be →", answers: ["was were been", "was/were been", "was been", "were been"] },
-        { cue: "verb", prompt: "buy →", answers: ["bought bought"] },
-        { cue: "verb", prompt: "write →", answers: ["wrote written"] },
-        { cue: "verb", prompt: "take →", answers: ["took taken"] },
-        { cue: "verb", prompt: "give →", answers: ["gave given"] },
-        { cue: "verb", prompt: "lose →", answers: ["lost lost"] },
-        { cue: "verb", prompt: "ride →", answers: ["rode ridden"] },
-        { cue: "verb", prompt: "know →", answers: ["knew known"] },
-        { cue: "verb", prompt: "fall →", answers: ["fell fallen"] }
+        { q: N("ICE RINK", "Sorry! The rink is closed on Monday, January 26. See you on Tuesday!"), options: L8, answer: 0 },
+        { q: N("HAVE YOU SEEN MAX?", "Our small brown dog ran away from the park on Sunday. Please call us!"), options: L8, answer: 1 },
+        { q: N("TRY IT!", "Come to our first swimming lesson for free. Saturdays at 10 a.m."), options: L8, answer: 2 },
+        { q: N("SCHOOL BUS", "From next week, the bus leaves at 7:30, not at 7:45."), options: L8, answer: 3 },
+        { q: N("LIBRARY", "Please turn off your phone. No calls in the reading room."), options: L8, answer: 4 },
+        { q: N("BIKE — $50", "Red, good as new. My daughter is too tall for it now. Call Megan."), options: L8, answer: 6 }
       ]
     },
 
-    /* ================= ERROR LOG ================= */
-    { type: "part", n: "09", icon: "star", title: "Error log", text: "Every mistake you made today — the review game uses them." },
+    { type: "part", n: "05", icon: "stopwatch", title: "Extra drill", text: "Make it automatic." },
+
+    {
+      type: "drill", label: "extra drill · automaticity", sticker: "stopwatch",
+      title: "Ten quick answers, twice each",
+      instructions: "Write the answer and press <b>Enter</b>. Each one must be right <b>twice</b>.",
+      items: [
+        { cue: "past", prompt: "go →", answers: ["went"] },
+        { cue: "past", prompt: "do →", answers: ["did"] },
+        { cue: "past", prompt: "come →", answers: ["came"] },
+        { cue: "past", prompt: "see →", answers: ["saw"] },
+        { cue: "past", prompt: "have →", answers: ["had"] },
+        { cue: "past · ?", prompt: "you / go out →", answers: ["did you go out"] },
+        { cue: "past · −", prompt: "I / not / do / it →", answers: ["i didn't do it", "i did not do it"] },
+        { cue: "always", prompt: "I / be / late →", answers: ["i'm always late", "i am always late"] },
+        { cue: "never", prompt: "she / do / the dishes →", answers: ["she never does the dishes"] },
+        { cue: "2 times a week", prompt: "→", answers: ["twice a week"] }
+      ]
+    },
+
+    { type: "part", n: "06", icon: "pencil", title: "Writing", text: "My last weekend." },
+
+    {
+      type: "write", label: "writing · my last weekend", sticker: "pencil",
+      title: "My last weekend",
+      instructions: "Write <b>6–7 sentences</b>. Where were you last weekend? What did you do? How often do you do these things?",
+      words: ["was", "were", "went", "did", "didn’t", "go swimming", "go out", "go shopping", "do homework", "do the dishes", "always", "usually", "often", "sometimes", "never", "once a week"],
+      checks: [
+        { label: "was or were", pattern: "\\b(was|were)\\b" },
+        { label: "didn’t + verb", pattern: "\\b(didn't|didn’t|did not)\\s+\\w+" },
+        { label: "no “goed / didn’t went”", pattern: "^(?![\\s\\S]*\\b(goed|doed|comed|didn't went|didn’t went|didn't did|didn’t did)\\b)[\\s\\S]+$" },
+        { label: "4+ words from the list (they light up)", words: 4 },
+        { label: "at least 6 sentences", sentences: 6 }
+      ],
+      sample: "Last weekend I was at home on Saturday morning. I did my homework and then I did the dishes. In the afternoon my friends and I went shopping at the mall. On Sunday we went swimming. I usually go swimming once a week. I didn’t go out on Sunday evening because I was tired."
+    },
+
+    { type: "part", n: "07", icon: "star", title: "Error log", text: "Every mistake — we review them next time." },
 
     { type: "review", label: "error log", title: "My mistakes today" }
   ]
@@ -680,7 +654,7 @@ function h(tag, props){
 function clear(obj){ for (const k of Object.keys(obj)) delete obj[k]; }
 function emo(x){
   if (!x) return "";
-  if (/^[a-z0-9-]+$/.test(x)) return h("img", { src: "assets/emoji/" + x + ".png", alt: "", draggable: "false" });
+  if (/^[a-z0-9-]+$/.test(x)) return h("img", { src: "../assets/emoji/" + x + ".png", alt: "", draggable: "false" });
   return document.createTextNode(x);
 }
 function norm(s, dWord){

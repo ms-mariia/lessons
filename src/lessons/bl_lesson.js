@@ -2,10 +2,10 @@ const IMG = f => "assets/img/" + f;
 const H = v => ` <span class=hint>(${v})</span>`;
 const LESSON = {
   id: "boss-level-checkpoint1-past-tenses",
-  kicker: "checkpoint · was / did / was doing / used to / have done",
+  kicker: "final test · was / did / was doing / used to / have done · words",
   titleHTML: 'Boss <em>level</em>',
   title: "Boss level",
-  subtitle: "Six levels, one boss. Everything we’ve done about the past — can you clear them all?",
+  subtitle: "Seven levels, one boss. Everything we’ve done about the past — plus the words for people and take / bring. Can you clear them all?",
   stickers: ["joystick", "trophy"],
   confetti: ["joystick", "trophy", "star", "sparkles", "zap"],
 
@@ -141,8 +141,41 @@ const LESSON = {
       ]
     },
 
+    /* ================= LEVEL 7 · WORDS ================= */
+    { type: "part", n: "07", icon: "speech", title: "Level 7 · words", text: "What’s she like? · take or bring?" },
+
+    {
+      type: "match", label: "level 7 · what’s he like?", sticker: "speech",
+      title: "People words",
+      instructions: "Drag each meaning to its word — or tap a meaning, then tap a gap.",
+      pairs: [
+        ["reliable", "you can always trust them to help"],
+        ["confident", "sure of yourself"],
+        ["shy", "nervous with new people"],
+        ["hard-working", "works a lot and doesn’t give up"],
+        ["generous", "happy to give things to others"],
+        ["honest", "always tells the truth"],
+        ["patient", "can wait calmly"],
+        ["creative", "has lots of new ideas"]
+      ]
+    },
+
+    {
+      type: "mcq", label: "level 7 · take, bring, it takes", sticker: "speech",
+      title: "Take or bring?",
+      instructions: "Choose the correct option.",
+      items: [
+        { q: "It ___ me 20 minutes to walk to school.", options: ["takes", "brings", "makes"], answer: 0 },
+        { q: "Are you going to the kitchen? Can you ___ me some water?", options: ["take", "bring", "get to"], answer: 1 },
+        { q: "___ an umbrella with you — it’s going to rain.", options: ["Bring", "Take", "Make"], answer: 1 },
+        { q: "My aunt always ___ us cookies when she visits.", options: ["brings", "takes", "does"], answer: 0 },
+        { q: "Can I ___ a photo of you?", options: ["make", "do", "take"], answer: 2 },
+        { q: "You can borrow my book, but please ___ it back on Monday.", options: ["take", "bring", "go"], answer: 1 }
+      ]
+    },
+
     /* ================= BOSS ================= */
-    { type: "part", n: "07", icon: "trophy", title: "The boss", text: "Ten mistakes. One shot each. Fix them all!" },
+    { type: "part", n: "08", icon: "trophy", title: "The boss", text: "Ten mistakes. One shot each. Fix them all!" },
 
     {
       type: "correct", label: "boss · fix it", sticker: "trophy",
@@ -163,7 +196,7 @@ const LESSON = {
     },
 
     /* ================= SPEED ================= */
-    { type: "part", n: "08", icon: "stopwatch", title: "Bonus round", text: "Irregular verbs — fast!" },
+    { type: "part", n: "09", icon: "stopwatch", title: "Bonus round", text: "Irregular verbs — fast!" },
 
     {
       type: "drill", label: "bonus · irregular verbs", sticker: "stopwatch",
@@ -186,7 +219,7 @@ const LESSON = {
     },
 
     /* ================= ERROR LOG ================= */
-    { type: "part", n: "09", icon: "star", title: "Error log", text: "Every mistake you made today — the review game uses them." },
+    { type: "part", n: "10", icon: "star", title: "Error log", text: "Every mistake you made today — the review game uses them." },
 
     { type: "review", label: "error log", title: "My mistakes today" }
   ]
