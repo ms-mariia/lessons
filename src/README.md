@@ -9,7 +9,7 @@ This folder keeps the parts the pages are built from, so a new lesson can be mad
 
 ```
 src/engine/   engine.js + renderers (dd_render: drag words, sort_render: boxes, bd_render: cake / wheel / gifts / balloons,
-              tm_render: block timer, vid_render: video T/F), body_head.html (page frame), base.css (shared styles)
+              tm_render: block timer, vid_render: video T/F, lbl_render: label the picture + say it with the mic), body_head.html (page frame), base.css (shared styles)
 src/themes/   one CSS file per lesson design (colors, fonts, background)
 src/lessons/  one LESSON object per lesson (<prefix>_lesson.js)
 src/tools/    build.py (build a page), le_test.py (Playwright auto-solve test), shot.py (screenshots),

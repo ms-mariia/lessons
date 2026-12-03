@@ -13,7 +13,7 @@ def rep(old, new):
     global e
     assert old in e, old[:60]
     e = e.replace(old, new, 1)
-rep("/* ---------- build page ---------- */", open(S + "/dd_render.js").read() + open(S + "/sort_render.js").read() + open(S + "/bd_render.js").read() + open(S + "/tm_render.js").read() + open(S + "/vid_render.js").read() + "\n/* ---------- build page ---------- */")
+rep("/* ---------- build page ---------- */", open(S + "/dd_render.js").read() + open(S + "/sort_render.js").read() + open(S + "/bd_render.js").read() + open(S + "/tm_render.js").read() + open(S + "/vid_render.js").read() + open(S + "/lbl_render.js").read() + "\n/* ---------- build page ---------- */")
 rep('const LABEL = { rule: "theory",', 'const LABEL = { mcq: "multiple choice", match: "match", dragwords: "drag & drop", correct: "correct the mistakes", rephrase: "rewrite", write: "writing", drill: "speed drill", rule: "theory",')
 rep("  const api = RENDER[sec.type] ? RENDER[sec.type](sec, s, body) : null;\n  if (!api) return;",
     "  const api = RENDER[sec.type] ? RENDER[sec.type](sec, s, body) : null;\n  if (!api || api.noFoot) return;")
